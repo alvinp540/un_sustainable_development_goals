@@ -1,0 +1,64 @@
+body {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+margin: 0;
+padding: 0;
+text-align: center;
+background: #f5f5f5;
+}
+
+
+header {
+background: #004080;
+color: white;
+padding: 20px;
+}
+
+
+.goals {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+gap: 20px;
+padding: 20px;
+}
+
+
+.goal {
+background: white;
+border-radius: 8px;
+padding: 10px;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.goal img {
+width: 100%;
+height: auto;
+border-radius: 6px;
+}
+
+
+.goal p {
+margin: 10px 0 0;
+font-weight: bold;
+font-size: 14px;
+}
+
+
+/* Individual goal customizations */
+.goal-1 img { border: 3px solid #e5243b; }
+.goal-2 img { border: 3px solid #dda63a; }
+.goal-3 img { border: 3px solid #4c9f38; }
+.goal-4 img { border: 3px solid #c5192d; }
+.goal-5 img { border: 3px solid #ff3a21; }
+.goal-6 img { border: 3px solid #26bde2; }
+.goal-7 img { border: 3px solid #fcc30b; }
+.goal-8 img { border: 3px solid #a21942; }
+.goal-9 img { border: 3px solid #fd6925; }
+.goal-10 img { border: 3px solid #dd1367; }
+.goal-11 img { border: 3px solid #fd9d24; }
+.goal-12 img { border: 3px solid #bf8b2e; }
+.goal-13 img { border: 3px solid #3f7e44; }
+.goal-14 img { border: 3px solid #0a97d9; }
+.goal-15 img { border: 3px solid #56c02b; }
+.goal-16 img { border: 3px solid #00689d; }
+.goal-17 img { border: 3px solid #19486a; }
